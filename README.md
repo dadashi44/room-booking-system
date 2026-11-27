@@ -23,7 +23,8 @@
 | Участник | Роль | Обязанности |
 |----------|------|-------------|
 | dadashi44 | Team Lead, Frontend Developer | планирование, бэклог и доска, список аудиторий, поиск свободных, интеграция |
-| zamanbek0229 | Frontend Developer, QA Engineer | бронирование и отмена, проверка конфликтов, тестирование, проверка Pull Requests |
+| zamanbek0229 | Frontend Developer | бронирование и отмена, проверка пересечений, проверка Pull Requests |
+| glasarikglobg | QA Engineer, Technical Writer | тестирование, руководство пользователя, проверка Pull Requests |
 
 ## Структура
 
