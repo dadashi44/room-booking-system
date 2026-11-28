@@ -23,8 +23,9 @@
 | Участник | Роль | Обязанности |
 |----------|------|-------------|
 | zamanbek0229 | Project Manager, Frontend Developer | планирование итераций, бэклог и Kanban-доска, сроки, связь с преподавателем; бронирование и отмена, проверка пересечений |
-| dadashi44 | Tech Lead, Frontend Developer | структура проекта, технические решения, интеграция веток в `main`; список аудиторий, поиск свободных, фильтр |
-| glasarikglobg | QA Engineer, Technical Writer | тестирование, руководство пользователя, проверка Pull Requests |
+| dadashi44 | Tech Lead, Frontend Developer | структура проекта, технические решения, интеграция веток в `main`; список аудиторий, поиск свободных, хранение данных |
+| DEMOHCHIK | Frontend Developer, QA Engineer | фильтр аудиторий, тестирование, проверка Pull Requests |
+| glasarikglobg | Technical Writer | руководство пользователя, проверка Pull Requests |
 
 ## Структура
 
