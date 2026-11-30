@@ -9,9 +9,32 @@
 <body>
   <main class="app">
     <h1>Бронирование аудиторий</h1>
-    <!-- Поиск, список аудиторий и форма бронирования добавляются в отдельных ветках -->
+
+    <section class="search">
+      <label>Дата
+        <input type="date" id="date">
+      </label>
+      <label>Начало
+        <input type="time" id="start" step="900">
+      </label>
+      <label>Конец
+        <input type="time" id="end" step="900">
+      </label>
+    </section>
+
+    <section id="filters" class="filters"></section>
+
+    <p id="search-message" class="message"></p>
     <ul id="room-list" class="room-list"></ul>
+
+    <section id="booking-panel" class="panel" hidden></section>
+    <section id="my-bookings" class="my-bookings"></section>
   </main>
+
   <script src="script.js"></script>
+  <script src="rooms.js"></script>
+  <script src="filter.js"></script>
+  <script src="booking.js"></script>
+  <script src="my-bookings.js"></script>
 </body>
 </html>
